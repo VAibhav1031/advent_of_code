@@ -50,6 +50,9 @@ void position_dial(char *stuff, int *zero_count, int *current_pos) {
   }
 }
 
+// PART 2: IT only wants us to calculate the number of zero in the roatation
+// crosses it could be  partial_cross , full_crosses (in which we crossed the
+// zero) partial cross mostly from any position (except from 0)
 void position_dial_1(char *stuff, int *zero_count, int *current_pos) {
 
   int prev = *current_pos;
